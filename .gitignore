@@ -1,0 +1,13 @@
+# NetBeans
+build/
+dist/
+nbproject/private/
+
+# Maven and compiled Java output
+target/
+*.class
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
